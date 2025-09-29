@@ -1,0 +1,9 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "savanna": "2025-09-22 17:43:51 +0000",
+      "savanna_rock": "2025-09-22 17:44:07 +0000"
+    },
+    "done": false
+  }
+}
